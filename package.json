@@ -1,0 +1,21 @@
+{
+  "name": "module11_homework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": "git+https://github.com/Giratan/module11_homework.git",
+  "keywords": [],
+  "author": "Giratan <fadey.net@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Giratan/module11_homework/issues"
+  },
+  "homepage": "https://github.com/Giratan/module11_homework#readme",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
